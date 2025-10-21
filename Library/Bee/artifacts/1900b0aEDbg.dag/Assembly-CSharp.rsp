@@ -392,6 +392,7 @@
 "Assets/Scripts/Debug/JudgmentVisualizer.cs"
 "Assets/Scripts/Note/HoldNoteManager.cs"
 "Assets/Scripts/Note/NoteData.cs"
+"Assets/Scripts/Note/StructureSymbol.cs"
 "Assets/Scripts/Note/TapNote.cs"
 "Assets/Scripts/System/ChartParser.cs"
 "Assets/Scripts/System/ChartSpawner.cs"
