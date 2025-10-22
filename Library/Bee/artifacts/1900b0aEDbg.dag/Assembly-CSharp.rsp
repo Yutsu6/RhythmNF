@@ -399,7 +399,6 @@
 "Assets/Scripts/System/CursorController.cs"
 "Assets/Scripts/System/JudgmentManager.cs"
 "Assets/Scripts/System/LoopChartParser.cs"
-"Assets/Scripts/System/LoopManager.cs"
 "Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark01.cs"
 "Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark01_UGUI.cs"
 "Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark02.cs"
