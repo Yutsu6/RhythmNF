@@ -394,7 +394,6 @@
 "Assets/Scripts/Note/NoteData.cs"
 "Assets/Scripts/Note/StructureSymbol.cs"
 "Assets/Scripts/Note/TapNote.cs"
-"Assets/Scripts/Struct/LoopManager.cs"
 "Assets/Scripts/System/ChartParser.cs"
 "Assets/Scripts/System/ChartSpawner.cs"
 "Assets/Scripts/System/CursorController.cs"
